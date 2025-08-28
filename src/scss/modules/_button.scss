@@ -1,0 +1,30 @@
+.button {
+  font-family: Karla;
+  font-size: 16px;
+  display: flex;
+  padding: 8px 12px;
+  align-items: flex-start;
+  align-self: stretch;
+  margin: 70px;
+}
+
+.primary {
+  border-radius: 4px;
+  border: none;
+  background: (#faa8a8);
+}
+.primary:hover {
+  background: white;
+  border-radius: 4px;
+  border: 1px solid var(--pink-300, #faa8a8);
+  color: #faa8a8;
+}
+
+.secondary {
+  background: white;
+  border: 1px solid (var(--gray));
+}
+.secondary:hover {
+  border-color: #928c8c;
+  color: #928c8c;
+}
