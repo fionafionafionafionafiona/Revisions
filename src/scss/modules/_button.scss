@@ -10,8 +10,9 @@
 
 .primary {
   border-radius: 4px;
-  border: none;
+  border: 1px solid transparent;
   background: (#faa8a8);
+  transition: all 0.3s ease;
 }
 .primary:hover {
   background: white;
@@ -23,6 +24,7 @@
 .secondary {
   background: white;
   border: 1px solid (var(--gray));
+  transition: all 0.3s ease;
 }
 .secondary:hover {
   border-color: #928c8c;
